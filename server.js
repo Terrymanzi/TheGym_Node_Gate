@@ -48,11 +48,11 @@ app.get("/convert", (req, res) => {
   } else {
     // conversion
     if (currency === "usd") {
-      convertedAmount = amount * conversionRates.usd;
+      convertedAmount = amount * Number(conversionRates.usd);
     } else if (currency === "eur") {
-      convertedAmount = amount * conversionRates.eur;
+      convertedAmount = amount * Number(conversionRates.eur);
     } else {
-      convertedAmount = amount * conversionRates.gbp;
+      convertedAmount = amount * Number(conversionRates.gbp);
     }
 
     // response processing
